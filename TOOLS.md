@@ -1,11 +1,12 @@
 # Tools
 
-The server offers 21 tools in three groups. Which of them a client sees depends on the user and the permissions of the token or the sign-in:
+The server offers 23 tools in four groups. Which of them a client sees depends on the user and the permissions of the token or the sign-in:
 
 | Group | Available when |
 |---|---|
 | Documentation | the user has administrator rights |
 | Reading | the permission *Reading all data and the model via the MCP server* is granted (the tools for the model, permissions and diagnostics are available with the writing permission alone as well, so the current state can be read before a change) |
+| Logs | the permission *Reading all data and the model via the MCP server* is granted and the user has administrator rights |
 | Writing | the permission *Writing all data and the model via the MCP server* is granted |
 
 Every tool carries the standard MCP annotations: **read-only** tools never change anything, **destructive** tools can overwrite or delete existing data or parts of the application.
@@ -39,6 +40,13 @@ Every tool carries the standard MCP annotations: **read-only** tools never chang
 | `read_data` | read-only | reads records of a table, including its change history, with an optional condition |
 | `count_data` | read-only | counts records with an optional condition |
 | `read_attachment` | read-only | returns the content of an attachment (image, text or file) |
+
+## Logs
+
+| Tool | Annotation | What it does |
+|---|---|---|
+| `list_logs` | read-only | lists the log files of the instance, newest first, with their size and the time of the last change |
+| `get_log` | read-only | returns lines of a log file — its end, a range of lines or the lines containing a text — or the file as a ZIP archive |
 
 ## Writing
 

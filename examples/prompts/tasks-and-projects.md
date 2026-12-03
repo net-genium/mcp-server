@@ -16,4 +16,4 @@ We manage projects and tasks in our team. A project has a name, a customer, a pr
 
 **What is created:** the form Project with the nested table Task, and in each task the nested table Comment. The estimated and worked hours of the tasks are summed on the project automatically, the manager and the assignee are chosen from the users of the instance. The projects get a view page with a list and a button for a new project.
 
-Source: [Prompt gallery — Tasks and projects](https://www.netgenium.com/en/products/ai/prompt-gallery?utm_source=github#tasks-and-projects)
+Source: [Prompt gallery — Tasks and projects](https://www.netgenium.com/en/products/agentic-development/prompt-gallery?utm_source=github#tasks-and-projects)

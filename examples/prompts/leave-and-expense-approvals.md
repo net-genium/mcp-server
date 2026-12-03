@@ -16,4 +16,4 @@ Employees submit leave requests and expense claims, and their manager approves t
 
 **What is created:** the forms Leave request and Expense claim – the applicant and the approver are chosen from the users of the instance, type, currency and category are drop-down lists, the status is a radio button and the receipt an attachment. Each form gets a view page with a list of requests and a button for a new request.
 
-Source: [Prompt gallery — Leave and expense approvals](https://www.netgenium.com/en/products/ai/prompt-gallery?utm_source=github#leave-and-expense-approvals)
+Source: [Prompt gallery — Leave and expense approvals](https://www.netgenium.com/en/products/agentic-development/prompt-gallery?utm_source=github#leave-and-expense-approvals)

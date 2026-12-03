@@ -1,6 +1,6 @@
 # Client configurations
 
-The examples are for an instance at `https://identifier.netgenium.online`. For your instance three values differ: the address of the server, the name of the server and the name of the environment variable that holds the token. Copy the address from the **Server address** field on the **MCP token** tab of your instance; the two names are derived from it by the rule in [The name of the server and the environment variable](https://www.netgenium.com/en/docs/agentic-development/mcp-server-setup?utm_source=github#server-name).
+The examples are for an instance at `https://identifier.netgenium.online`. For your instance three values differ: the address of the server, the name of the server and the name of the environment variable that holds the token. Copy the address from the **Server address** field on the **MCP token** tab of your instance; the two names are derived from it by the rule in [The name of the server and the environment variable](https://www.netgenium.com/en/docs/connecting-an-ai-tool/mcp-claude-code-codex?utm_source=github#server-name).
 
 The token itself never goes into a configuration file — only the name of the environment variable that holds it.
 

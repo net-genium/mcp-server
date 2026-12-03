@@ -16,4 +16,4 @@ We receive complaints and service requests from customers. A complaint has a num
 
 **What is created:** the form Complaint with the nested table Service intervention. The hours and prices of the interventions are summed on the complaint automatically, the technician is chosen from the users of the instance and the customer from an existing customer list, if the instance has one (otherwise the AI creates a Customer form as well). The complaints get a view page with a list and a button for a new complaint.
 
-Source: [Prompt gallery — Complaints and service](https://www.netgenium.com/en/products/ai/prompt-gallery?utm_source=github#complaints-and-service)
+Source: [Prompt gallery — Complaints and service](https://www.netgenium.com/en/products/agentic-development/prompt-gallery?utm_source=github#complaints-and-service)

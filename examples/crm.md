@@ -2,7 +2,7 @@
 
 Claude connects to a NET Genium Online instance through its built-in MCP server and builds a CRM straight into it — the tables, the forms, the relations between them and the overviews — in one conversation. The result runs the moment it is written, and you keep developing it with the same agent.
 
-Video and the full story: [Build a CRM with Claude on a real database](https://www.netgenium.com/en/products/ai/build-a-crm-with-claude?utm_source=github)
+Video and the full story: [Build a CRM with Claude on a real database](https://www.netgenium.com/en/products/agentic-development/build-a-crm-with-claude?utm_source=github)
 
 ## The prompt to start with
 

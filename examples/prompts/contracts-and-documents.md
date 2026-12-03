@@ -16,4 +16,4 @@ We keep track of contracts with partners and the related documents. A contract h
 
 **What is created:** the forms Contracting party and Contract. Amendments and documents are nested tables in the contract form, type, currency and status are select controls, the signed contract and the document files are attachments. The contracting parties and the contracts get view pages with lists and buttons for a new record.
 
-Source: [Prompt gallery — Contracts and documents](https://www.netgenium.com/en/products/ai/prompt-gallery?utm_source=github#contracts-and-documents)
+Source: [Prompt gallery — Contracts and documents](https://www.netgenium.com/en/products/agentic-development/prompt-gallery?utm_source=github#contracts-and-documents)

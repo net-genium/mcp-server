@@ -59,4 +59,4 @@ Every tool carries the standard MCP annotations: **read-only** tools never chang
 | `write_model` | destructive | creates, changes and deletes application groups, applications, forms, view pages, controls, queries and scripts |
 | `write_user_settings` | destructive | writes portlets, favourite items and view table settings of users |
 
-The complete descriptions and parameters are returned by the server in `tools/list`. The behaviour of every tool is described in [The integrated MCP server](https://www.netgenium.com/en/docs/agentic-development/mcp-data-server?utm_source=github).
+The complete descriptions and parameters are returned by the server in `tools/list`. The behaviour of every tool is described in [The integrated MCP server](https://www.netgenium.com/en/docs/how-integration-works/integrated-mcp-server?utm_source=github).

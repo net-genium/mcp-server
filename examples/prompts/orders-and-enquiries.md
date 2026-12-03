@@ -16,4 +16,4 @@ We keep track of enquiries from customers and of the orders that come out of the
 
 **What is created:** the forms Customer, Contact person, Enquiry, Order, Note and Attachment. The order items are a nested table right in the order form and their prices are summed automatically, the salesperson and the responsible person are chosen from the users of the instance. Each form gets a view page with a list of records and a button for a new record.
 
-Source: [Prompt gallery — Orders and enquiries](https://www.netgenium.com/en/products/ai/prompt-gallery?utm_source=github#orders-and-enquiries)
+Source: [Prompt gallery — Orders and enquiries](https://www.netgenium.com/en/products/agentic-development/prompt-gallery?utm_source=github#orders-and-enquiries)

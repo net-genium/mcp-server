@@ -16,4 +16,4 @@ We keep records of stock items and company assets. A stock item has a code, a na
 
 **What is created:** the forms Stock item, Stock movement and Asset together with category lists. Service and inspections are nested tables in the asset form and their prices are summed, the current quantity of an item is calculated from the movements. The main forms and the category lists get view pages with lists and buttons for a new record.
 
-Source: [Prompt gallery — Stock and assets](https://www.netgenium.com/en/products/ai/prompt-gallery?utm_source=github#stock-and-assets)
+Source: [Prompt gallery — Stock and assets](https://www.netgenium.com/en/products/agentic-development/prompt-gallery?utm_source=github#stock-and-assets)

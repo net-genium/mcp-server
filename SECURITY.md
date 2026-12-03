@@ -9,7 +9,7 @@
 - **Personal tokens.** A token (`ngt_...`) is stored in the instance only as a hash. Deleting the token ends the access immediately. Keep it in an environment variable, never in a configuration file or a repository.
 - **Changes stay visible.** Changes of the model show up in the instance immediately; data can be written together with a record in the change history.
 
-The details are in [The integrated MCP server](https://www.netgenium.com/en/docs/agentic-development/mcp-data-server?utm_source=github).
+The details are in [The integrated MCP server](https://www.netgenium.com/en/docs/how-integration-works/integrated-mcp-server?utm_source=github).
 
 ## Reporting a vulnerability
 

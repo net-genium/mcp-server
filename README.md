@@ -30,7 +30,7 @@ Add a custom connector with the address `https://mcp.netgenium.online/api.aspx`,
 
 Developer tools connect with a personal MCP token, which you generate in your instance under **Change password → MCP token**. The same tab offers a **setup prompt** you can paste into Claude Code or Codex, and the tool writes its configuration on its own. To configure it by hand, see [`clients/`](clients/).
 
-The full guide, including Microsoft Copilot Studio and troubleshooting, is [Connecting an AI tool to the MCP server](https://www.netgenium.com/en/docs/agentic-development/mcp-server-setup?utm_source=github).
+The full guide, including Microsoft Copilot Studio and troubleshooting, is [Connecting an AI tool](https://www.netgenium.com/en/docs/connecting-an-ai-tool?utm_source=github).
 
 ## Tools
 
@@ -44,7 +44,7 @@ The full guide, including Microsoft Copilot Studio and troubleshooting, is [Conn
 ## Links
 
 - Official MCP registry: `com.netgenium/instance`
-- [NET Genium AI](https://www.netgenium.com/en/products/ai?utm_source=github) · [Agentic development](https://www.netgenium.com/en/docs/agentic-development?utm_source=github) · [Pricing](https://www.netgenium.com/en/pricing?utm_source=github)
+- [NET Genium AI](https://www.netgenium.com/en/products/ai?utm_source=github) · [Agentic development](https://www.netgenium.com/en/products/agentic-development?utm_source=github) · [Pricing](https://www.netgenium.com/en/pricing?utm_source=github)
 - [Create a free instance](https://www.netgenium.com/en/register.aspx?utm_source=github)
 
 Questions and support: [support](https://www.netgenium.com/en/support?utm_source=github) or support@netgenium.com. Security issues: see [SECURITY.md](SECURITY.md).

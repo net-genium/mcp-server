@@ -1,6 +1,6 @@
 # Prompts for six common business areas
 
-Proven descriptions for the built-in generator of NET Genium and prompts for an agent connected over MCP — each run on a real instance, with what came out of it. Source: [Prompt gallery](https://www.netgenium.com/en/products/ai/prompt-gallery?utm_source=github).
+Proven descriptions for the built-in generator of NET Genium and prompts for an agent connected over MCP — each run on a real instance, with what came out of it. Source: [Prompt gallery](https://www.netgenium.com/en/products/agentic-development/prompt-gallery?utm_source=github).
 
 - [Orders and enquiries](orders-and-enquiries.md)
 - [Leave and expense approvals](leave-and-expense-approvals.md)

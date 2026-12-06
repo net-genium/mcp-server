@@ -5,9 +5,9 @@ The server offers 23 tools in four groups. Which of them a client sees depends o
 | Group | Available when |
 |---|---|
 | Documentation | the user has administrator rights |
-| Reading | the permission *Reading all data and the model via the MCP server* is granted (the tools for the model, permissions and diagnostics are available with the writing permission alone as well, so the current state can be read before a change) |
-| Logs | the permission *Reading all data and the model via the MCP server* is granted and the user has administrator rights |
-| Writing | the permission *Writing all data and the model via the MCP server* is granted |
+| Reading | the permission *Reading all data and the model via the integrated MCP server* is granted (the tools for the model, permissions and diagnostics are available with the writing permission alone as well, so the current state can be read before a change) |
+| Logs | the permission *Reading all data and the model via the integrated MCP server* is granted and the user has administrator rights |
+| Writing | the permission *Writing all data and the model via the integrated MCP server* is granted |
 
 Every tool carries the standard MCP annotations: **read-only** tools never change anything, **destructive** tools can overwrite or delete existing data or parts of the application.
 

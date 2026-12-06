@@ -34,7 +34,7 @@ The full guide, including Microsoft Copilot Studio and troubleshooting, is [Conn
 
 ## Tools
 
-21 tools in three groups: documentation (administrators), reading (token permission *Reading all data and the model via the MCP server*) and writing (*Writing all data and the model via the MCP server*). See [TOOLS.md](TOOLS.md).
+21 tools in three groups: documentation (administrators), reading (token permission *Reading all data and the model via the integrated MCP server*) and writing (*Writing all data and the model via the integrated MCP server*). See [TOOLS.md](TOOLS.md).
 
 ## Examples
 

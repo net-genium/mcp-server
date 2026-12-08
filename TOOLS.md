@@ -1,6 +1,6 @@
 # Tools
 
-The server offers 23 tools in four groups. Which of them a client sees depends on the user and the permissions of the token or the sign-in:
+The server offers 28 tools. `whoami` is available to every token, the others come in four groups. Which of them a client sees depends on the user and the permissions of the token or the sign-in:
 
 | Group | Available when |
 |---|---|
@@ -10,6 +10,12 @@ The server offers 23 tools in four groups. Which of them a client sees depends o
 | Writing | the permission *Writing all data and the model via the integrated MCP server* is granted |
 
 Every tool carries the standard MCP annotations: **read-only** tools never change anything, **destructive** tools can overwrite or delete existing data or parts of the application.
+
+## Identity
+
+| Tool | Annotation | What it does |
+|---|---|---|
+| `whoami` | read-only | the identity of the owner of the token |
 
 ## Documentation
 
@@ -25,7 +31,9 @@ Every tool carries the standard MCP annotations: **read-only** tools never chang
 |---|---|---|
 | `get_model` | read-only | the implementation model — application groups, applications, edit forms, view pages, controls, scripts and queries — narrowed to one application or form |
 | `get_model_history` | read-only | saved versions of a script, a database query or the code of an HTML or JavaScript control |
+| `get_app_help` | read-only | a brief description of the applications, for answering users |
 | `get_permissions` | read-only | user groups and rights groups |
+| `get_group_members` | read-only | the members of a user group, direct ones as well as those through a rights group |
 | `get_data_model` | read-only | the SQL data model as `CREATE TABLE` statements |
 | `get_usage_statistics` | read-only | execution counts and times of forms, view pages, queries and scripts over the last 30 days |
 | `get_record_counts` | read-only | the number of records of every table |
@@ -39,6 +47,7 @@ Every tool carries the standard MCP annotations: **read-only** tools never chang
 |---|---|---|
 | `read_data` | read-only | reads records of a table, including its change history, with an optional condition |
 | `count_data` | read-only | counts records with an optional condition |
+| `get_record_history` | read-only | the change history of one record |
 | `read_attachment` | read-only | returns the content of an attachment (image, text or file) |
 
 ## Logs
@@ -47,6 +56,7 @@ Every tool carries the standard MCP annotations: **read-only** tools never chang
 |---|---|---|
 | `list_logs` | read-only | lists the log files of the instance, newest first, with their size and the time of the last change |
 | `get_log` | read-only | returns lines of a log file — its end, a range of lines or the lines containing a text — or the file as a ZIP archive |
+| `get_user_activity_log` | read-only | the activity log of users |
 
 ## Writing
 

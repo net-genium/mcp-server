@@ -1,6 +1,6 @@
 # Tools
 
-The server offers 28 tools. `whoami` is available to every token, the others come in four groups. Which of them a client sees depends on the user and the permissions of the token or the sign-in:
+The server offers 32 tools. `whoami` is available to every token, `send_feedback` to every token of an instance that allows sending error reports to NetGenium, the others come in four groups. Which of them a client sees depends on the user and the permissions of the token or the sign-in:
 
 | Group | Available when |
 |---|---|
@@ -11,11 +11,12 @@ The server offers 28 tools. `whoami` is available to every token, the others com
 
 Every tool carries the standard MCP annotations: **read-only** tools never change anything, **destructive** tools can overwrite or delete existing data or parts of the application.
 
-## Identity
+## Identity and feedback
 
 | Tool | Annotation | What it does |
 |---|---|---|
 | `whoami` | read-only | the identity of the owner of the token |
+| `send_feedback` | destructive | sends a report about a problem with the platform to the technical support of NetGenium by e-mail, only when the user asks for it and after the user approves the text |
 
 ## Documentation
 
@@ -57,11 +58,14 @@ Every tool carries the standard MCP annotations: **read-only** tools never chang
 | `list_logs` | read-only | lists the log files of the instance, newest first, with their size and the time of the last change |
 | `get_log` | read-only | returns lines of a log file — its end, a range of lines or the lines containing a text — or the file as a ZIP archive |
 | `get_user_activity_log` | read-only | the activity log of users |
+| `list_service_logs` | read-only | lists the Windows services whose logs the administrator of the server made available, or the log files of one of them |
+| `get_service_log` | read-only | returns lines of a log file of a Windows service — its end, a range of lines or the lines containing a text |
 
 ## Writing
 
 | Tool | Annotation | What it does |
 |---|---|---|
+| `create_application` | write | creates a new application, or new forms in an existing one, from a description of its tables — edit forms with their controls, view pages and foreign keys; for users with administrator rights |
 | `write_data` | destructive | creates or updates a record, optionally recorded in the change history |
 | `delete_data` | destructive | deletes records by id or condition |
 | `create_attachment` | write | stores a new file and returns its id for a File or Image column |

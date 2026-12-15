@@ -6,7 +6,7 @@
 - **Extend:** “Add a field Next inspection date to the asset form and a view page Inspections in the next 30 days that lists the assets with an inspection between today and 30 days ahead, sorted by date.” – The agent adds the field and creates a page with a date condition relative to today.
 - **Daily work:** “List the assets Jane Smith is responsible for, with their purchase price and status, and calculate the total value of the assets in use.” – The agent reads the records from the instance and answers. Nothing is changed.
 
-## Description for the generator
+## Description for the application generator
 
 Application name: **Stock and assets**
 

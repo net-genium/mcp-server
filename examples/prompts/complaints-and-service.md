@@ -6,7 +6,7 @@
 - **Extend:** “Add a view page Open complaints by technician – a statistics table with the number of unresolved complaints and the total hours for each technician – and a page Complaints waiting for a part sorted by the date received.” – The agent creates two view pages: one with an aggregate query grouped by technician, the other with a condition on the status.
 - **Daily work:** “Which complaints have been in progress for more than 14 days and who is handling them? For the ones waiting for a part, list the fault description.” – The agent reads the complaints and interventions from the instance and answers. Nothing is changed.
 
-## Description for the generator
+## Description for the application generator
 
 Application name: **Complaints and service**
 

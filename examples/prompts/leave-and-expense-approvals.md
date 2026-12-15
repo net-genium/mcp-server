@@ -6,7 +6,7 @@
 - **Extend:** “Add Approve and Reject buttons to both forms. They should set the status, fill in the signed-in user and today's date in the decision fields and save the record. Show the buttons only on a submitted request.” – The agent adds the buttons with scripts that set the values and save the record, and a form JavaScript that hides the buttons on a request that has been decided.
 - **Daily work:** “List all submitted leave requests and expense claims and, for each, give the applicant, the dates or the amount and how long it has been waiting for a decision.” – The agent reads the requests from the instance and composes the answer. Nothing is changed.
 
-## Description for the generator
+## Description for the application generator
 
 Application name: **Leave and expense approvals**
 

@@ -6,7 +6,7 @@
 - **Extend:** “Add a view page Contracts expiring within 90 days – valid contracts whose validity ends between today and 90 days ahead, sorted by the end of validity, with a sum of their value.” – The agent creates a page with conditions on the status and the date range and with a totals row.
 - **Daily work:** “Which contracts end by the end of the year, what is their value and who is responsible for them? Give the number of amendments for each.” – The agent reads the contracts and amendments from the instance and answers. Nothing is changed.
 
-## Description for the generator
+## Description for the application generator
 
 Application name: **Contracts and documents**
 

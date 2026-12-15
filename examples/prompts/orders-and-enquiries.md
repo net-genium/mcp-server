@@ -6,7 +6,7 @@
 - **Extend:** “Add the fields Handed over to customer (a date) and Complaint (a checkbox) to the Order form. Show both in the order overview and add a view page Overdue orders that lists unfinished orders whose delivery date is in the past.” – The agent adds both fields to the existing form, puts them among the columns of the overview and creates a new view page with query conditions.
 - **Daily work:** “How many enquiries have we received this year, how many of them did we win, and what is the total value of the orders in progress? List the five orders with the nearest delivery date as well.” – The agent reads the records straight from the database of the instance and answers from them. Nothing is changed.
 
-## Description for the generator
+## Description for the application generator
 
 Application name: **Orders and enquiries**
 

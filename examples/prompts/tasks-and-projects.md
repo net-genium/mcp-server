@@ -6,7 +6,7 @@
 - **Extend:** “Add a view page Board with a kanban of tasks by status and a calendar of task due dates. Add a field Completion date to the task, filled in with today's date when a task is saved in the status done.” – The agent creates a view page with the Kanban and Calendar controls over the existing tasks, adds the field and a before-save script that fills it in.
 - **Daily work:** “Which tasks are not done, which of them are overdue, and how many hours are estimated for them? Sort them by priority.” – The agent reads the tasks from the instance and answers. Nothing is changed.
 
-## Description for the generator
+## Description for the application generator
 
 Application name: **Tasks and projects**
 
